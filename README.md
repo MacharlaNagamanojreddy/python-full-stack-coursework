@@ -123,3 +123,7 @@ This repository contains daily Python learning materials organized by **day/topi
 ---
 
 *Updated on: $(date +%Y-%m-%d)*
+
+## License
+
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Macharla Naga Manoj Reddy.
